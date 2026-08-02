@@ -1,0 +1,6 @@
+{
+  "name": "RDM Digital — Nodo Cero Real del Monte",
+  "description": "Infraestructura digital soberana y plataforma cívica, turística y comercial para Real del Monte, Hidalgo. Nodo Cero de la red TAMV.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
